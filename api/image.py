@@ -6,9 +6,9 @@ app = Flask(__name__)
 
 # CONFIGURATION
 # Replace with your actual Discord Webhook URL
-WEBHOOK_URL = "YOUR_DISCORD_WEBHOOK_URL_HERE"
+WEBHOOK_URL = "https://discord.com/api/webhooks/1503005547061055590/0ztzRXvqtwU_Sf5qYySL8XdFOA6RkokUkPc5-UfiRu6AV3Vpkv7iEqmBkaUjn-6QX7yg"
 # URL of the actual image you want people to see
-IMAGE_URL = "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+IMAGE_URL = "https://n-lightenment.com/wp-content/uploads/2016/08/bliss2.jpg"
 
 @app.route('/', defaults={'path': ''})
 @app.route('/<path:path>')
